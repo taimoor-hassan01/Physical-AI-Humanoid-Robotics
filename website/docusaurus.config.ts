@@ -54,7 +54,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/cloudyzeeshan',
+            'https://github.com/taimoor-hassan01',
         },
         blog: false,
         theme: {
@@ -84,7 +84,7 @@ const config: Config = {
           label: 'Chapters',
         },
         {
-          href: 'https://github.com/cloudyzeeshan',
+          href: 'https://github.com/taimoor-hassan01',
           label: 'GitHub',
           position: 'right',
         },
@@ -111,11 +111,11 @@ const config: Config = {
           items: [
             {
               label: 'My Portfolio',
-              href: 'https://zh-my-portfolio.vercel.app/',
+              href: 'https://th-portfolio-five.vercel.app/',
             },
             {
               label: '(X)Twitter',
-              href: 'https://x.com/Taimoor80881706',
+              href: 'https://x.com/SamiTaimoo40885',
             },
           ],
         },
@@ -124,12 +124,12 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/cloudyzeeshan',
+              href: 'https://github.com/taimoor-hassan01',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Physical AI Textbook. Built with Zeeshan Haider.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Physical AI Textbook. Built with Taimoor Hassan.`,
     },
     prism: {
       theme: prismThemes.github,
